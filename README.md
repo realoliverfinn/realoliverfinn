@@ -1,4 +1,4 @@
-<img src="banner.jpg" alt="Light of the World tee on a New York street" width="100%">
+<img src="banner.webp" alt="THE WORD tees worn on streets, beaches and courts" width="100%">
 
 I build [THE WORD](https://thwrd.com) - a cultural movement that happens to make clothing.
 
